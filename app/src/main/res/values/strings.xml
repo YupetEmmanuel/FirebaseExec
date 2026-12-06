@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FirebaseExec</string>
+    <string name="title_user_registration">User Registration</string>
+    <string name="subtitle_user_registration">Enter the details below to save user information.</string>
+    <string name="hint_first_name">First Name</string>
+    <string name="hint_last_name">Last Name</string>
+    <string name="hint_description">Description</string>
+    <string name="btn_submit">Submit</string>
+</resources>
